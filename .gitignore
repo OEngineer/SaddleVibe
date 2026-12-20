@@ -1,0 +1,4 @@
+*.sc.lock
+*.bak
+.DS_Store
+/result.json
