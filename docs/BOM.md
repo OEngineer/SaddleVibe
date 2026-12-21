@@ -1,0 +1,74 @@
+# Raised saddle bill of materials
+
+[Overview](../README.md) · [Assembly](assembly.md) · [Excel workbook](../Tapered%20Saddle/BOM.xlsx)
+
+Quantities cover one raised M6 assembly. The coupon is extra. The workbook keeps the original shopping list on Sheet1 for price and link history only. The mat and bridge are optional historical purchases. Exclude the old backing strips, ¼-20 inserts and accessory rail duplicate.
+
+## Print list
+
+**[Check the coupon before printing either shell](assembly.md#1-print-the-test-plate-first)** · [Print settings for all parts](assembly.md#print-settings-by-part)
+
+**The two internal supports are identical.** Print two copies of either revised support. Rotate one 180° in plan so each X-brace faces the nearest shell end and the shelves point inward.
+
+Preview | File | Qty | Location
+---|---|---:|---
+<img src="images/M6-heat-insert-test-plate.png" width="132" alt="M6 heat insert test plate"> | [M6 heat insert test plate](../Tapered%20Saddle/P1S%20parts/STL/M6%20heat%20insert%20test%20plate.stl) | 1 per trial | Print first. Allow two spare inserts per fit test.
+<img src="images/Front-base.png" width="132" alt="Front base"> | [Front base](../Tapered%20Saddle/P1S%20parts/STL/Front%20base.stl) | 1 | Six side screws + front foot
+<img src="images/Center-base.png" width="132" alt="Center base"> | [Center base](../Tapered%20Saddle/P1S%20parts/STL/Center%20base.stl) | 1 | Four side screws across seam
+<img src="images/Rear-base.png" width="132" alt="Rear base"> | [Rear base](../Tapered%20Saddle/P1S%20parts/STL/Rear%20base.stl) | 1 | Six side screws + rear foot
+<img src="images/Front-shell.png" width="132" alt="Front shell"> | [Front shell](../Tapered%20Saddle/P1S%20parts/STL/Front%20shell.stl) | 1 | Eight inserts
+<img src="images/Rear-shell.png" width="132" alt="Rear shell"> | [Rear shell](../Tapered%20Saddle/P1S%20parts/STL/Rear%20shell.stl) | 1 | Eight inserts
+<img src="images/Internal-Support-Front.png" width="132" alt="Internal Support Front"> | [Internal Support Front](../Tapered%20Saddle/P1S%20parts/STL/Internal%20Support%20Front.stl) | 1 | Two spacers at top
+<img src="images/Internal-Support-Back.png" width="132" alt="Internal Support Back"> | [Internal Support Back](../Tapered%20Saddle/P1S%20parts/STL/Internal%20Support%20Back.stl) | 1 | Two spacers at top
+<img src="images/Toy-Mount-Internal.png" width="132" alt="Toy Mount Internal"> | [Toy Mount Internal](../Tapered%20Saddle/P1S%20parts/STL/Toy%20Mount%20Internal.stl) | 1 | Motor below, rods above
+<img src="images/Full-length-attachment-rail.png" width="132" alt="Full-length attachment rail"> | [Full-length attachment rail](../Tapered%20Saddle/P1S%20parts/STL/Full-length%20attachment%20rail.stl) | 1 | One rail only
+<img src="images/Left-front-riser.png" width="132" alt="Left front riser"> | [Left front riser](../Tapered%20Saddle/P1S%20parts/STL/Left%20front%20riser.stl) | 1 | Match side and base segment
+<img src="images/Left-center-riser.png" width="132" alt="Left center riser"> | [Left center riser](../Tapered%20Saddle/P1S%20parts/STL/Left%20center%20riser.stl) | 1 | Match side and base segment
+<img src="images/Left-rear-riser.png" width="132" alt="Left rear riser"> | [Left rear riser](../Tapered%20Saddle/P1S%20parts/STL/Left%20rear%20riser.stl) | 1 | Match side and base segment
+<img src="images/Right-front-riser.png" width="132" alt="Right front riser"> | [Right front riser](../Tapered%20Saddle/P1S%20parts/STL/Right%20front%20riser.stl) | 1 | Match side and base segment
+<img src="images/Right-center-riser.png" width="132" alt="Right center riser"> | [Right center riser](../Tapered%20Saddle/P1S%20parts/STL/Right%20center%20riser.stl) | 1 | Match side and base segment
+<img src="images/Right-rear-riser.png" width="132" alt="Right rear riser"> | [Right rear riser](../Tapered%20Saddle/P1S%20parts/STL/Right%20rear%20riser.stl) | 1 | Match side and base segment
+
+## Shell lining
+
+Preview | Material | Quantity
+---|---|---
+<img src="images/butyl-lining.jpg" width="160" alt="Butyl lining inside a shell"> | [Self-adhesive butyl rubber sheets, 0.08 in (2.03 mm)](https://www.amazon.com/dp/B0DGZK1W3N) | Enough for [one layer inside both shells](assembly.md#line-both-shells-for-noise-reduction). Cut to fit for noise reduction.
+
+## Hardware and electrical parts
+
+![Motor, supports and rail with shells hidden](images/stack.png)
+
+Group | Item | Qty | Fit notes
+---|---|---:|---
+Shell | M6 short heat-set insert | 16 | CNC Kitchen TC-M6x6.8 • 8.1 mm pilot
+Shell | M6 side screw | 16 | Measure through 15.35 mm plus washers before engagement
+Shell | M6 × 30 socket screw • foot | 2 | Calculated length • 3.1 mm beyond locknut
+Shell | M6 × 25 socket screw • seam | 4 | Calculated length • 1.8 mm beyond locknut
+Shell | M6 flat washer | 12 | 12 mm OD × 1.6 mm, two per seam or foot screw
+Shell | M6 nylon insert locknut | 6 | 6 mm tall, one per seam or foot screw
+Support | M6 × 35 socket screw | 4 | Heads above internal plate. About 4 mm past locknut.
+Support | M6 flat washer | 8 | 12 mm OD × 1.6 mm, two per joint
+Support | M6 nylon insert locknut | 4 | 6 mm tall, below support shelf washer
+Support | Rubber spacer for M6 | 4 | 12 mm OD × 10 mm nominal height
+Motor | SL-3650 motor | 1 | Check ear spacing 54.61 × 50.55 mm and electrical rating
+Motor | M6 × 35 socket screw | 4 | Heads above. About 3.8 mm past locknut.
+Motor | M6 flat washer | 8 | 12 mm OD × 1.6 mm, two per joint
+Motor | M6 hex nut | 8 | Two between plate and ear per joint
+Motor | M6 nylon insert locknut | 4 | 6 mm tall, below each ear washer
+Rail | M6 threaded rod • front | 1 | 62 mm finished length
+Rail | M6 threaded rod • rear | 1 | 70 mm finished length
+Rail | M6 flat washer | 8 | 12 mm OD × 1.4 mm, four per rod
+Rail | M6 locknut | 8 | 6 mm modeled height, four per rod
+Power | [5.5 × 2.1 mm DC panel jack with leads and retaining nut](https://www.amazon.com/dp/B0DX1ZQ84K) | 2 | One controller input and one rear motor jack. [Mount in the 12 mm rear opening before splicing](assembly.md#mount-the-rear-power-jack-before-splicing)
+Power | Insulated butt splice connectors | 2 | [One per motor lead](assembly.md#splice-the-motor-leads). Match both wire gauges and current.
+Power | [BOJACK PWM controller](https://www.amazon.com/dp/B09P6CMRC9) | 1 | [External controller assembly and wiring](assembly.md#6-wire-the-external-pwm-controller)
+Power | Project box and mounting hardware | 1 set | Allow clearance for knob, jack, gland and lid
+Power | PG7 cable gland with locknut | 1 | Match clamp range to round cable jacket
+Power | Pre-wired 5.5 × 2.1 mm male barrel plug with two-core cable | 1 | Captive controller output to rear jack
+Power | Regulated DC supply with mating plug | 1 | Match motor voltage, polarity and starting current
+Power | Cable and protection hardware | 1 | Select wiring, DC disconnect and overcurrent protection for actual load
+
+**Internal hardware subtotal** — 8 socket screws, 8 plain hex nuts, 8 nylon insert locknuts, 8 rail locknuts and 24 flat washers. Keep the two washer thicknesses separate. Shell hardware is additional. The seam and foot lengths are calculated with two 1.6 mm washers per screw.
+
+[Insert specification](https://cnckitchen.store/products/heat-set-insert-m6-x-6-8-20-pieces) · [Mounting dimensions](../Tapered%20Saddle/Parametric/M6%20shell%20mounting.md)
