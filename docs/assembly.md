@@ -132,7 +132,16 @@ Support foot × 2 | M6 × 30 mm | two 1.6 mm washers + 6.35 mm base + 6.35 mm fl
 
 Build the complete internal assembly outside the shells. Leave the attachment rail off until both rods pass through the roof.
 
-1. **Attach both M6 threaded rods to Toy Mount Internal.** Mark the front of the plate. The rod centers are about 80.5 and 160.5 mm from the front of the shell. Fit the **62 mm rod at the front** and the **70 mm rod at the rear**. On each rod, clamp the plate between two 1.6 mm washers with a locknut outside each washer. With the plate in its modeled position, leave 1.8 mm of rod below the lower nut. Leave both upper ends bare.
+**Identify the front of Toy Mount Internal.** Lay the loose plate flat. At each forked end, measure lengthwise from the straight line across the two fork tips to the center of the nearer rod hole. Use the tips as your reference, not the bottom of the fork cutout.
+
+End | Fork tips to hole center | M6 rod length
+---|---:|---:
+Front | 63.9 mm | 62 mm
+Rear | 76.9 mm | 70 mm
+
+Mark the end with the **shorter distance** as the front. The shorter rod goes there.
+
+1. **Attach both M6 threaded rods to Toy Mount Internal.** On each rod, clamp the plate between two 1.6 mm washers with a locknut outside each washer. With the plate in its modeled position, leave 1.8 mm of rod below the lower nut. Leave both upper ends bare.
 2. **Bolt the motor underneath the plate.** Use four M6 × 35 mm screws, heads and washers on top. Fit two plain nuts on each screw between the plate and the motor ear to set the 10.4 mm gap. Secure each ear with a washer and nylon insert locknut. Check that all four ears seat evenly, the rod ends clear the motor and the leads reach the rear jack with slack.
 3. **Bolt on both end supports.** Face each X-brace toward its shell end with the shelves pointing inward. Align the round upper holes first. Install the other four M6 × 35 mm screws from above, each with a washer under the head. Pass each screw through the plate, rubber spacer and shelf. Fit a washer and locknut below each shelf, nylon facing down. Check that the plate is level and both support feet sit flat.
 
