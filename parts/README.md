@@ -4,7 +4,7 @@
 
 **The two internal supports are identical.** Print two copies of either revised support. Rotate one 180° in plan so each X-brace faces the nearest shell end and the shelves point inward.
 
-**Low build** — Print the nine common parts and skip all six riser files. Use four uxcell studded feet in the existing corner holes without washers or spacers. Use twelve M6 × 16 screws with washers in the remaining side holes. See [base assembly](../docs/assembly.md#5-fit-the-base).
+**Low build** — Print the nine common parts and skip all six riser files. Use four uxcell studded feet in the existing corner holes without washers or spacers. Use twelve M6 × 16 mm screws with washers in the remaining side holes. See [base assembly](../docs/assembly.md#5-fit-the-base).
 
 **Raised build only — End risers swap diagonally.** Print two Left front risers and two Right front risers to cover all four corners. Rotate one of each 180° in plan. Left front becomes Right rear, and Right front becomes Left rear. Keep the feet flaring outward. Print the two center risers separately.
 

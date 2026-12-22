@@ -16,8 +16,8 @@ Raised · Six printed risers | Low · Four rubber feet
 
 Base | SolidCraft configuration | Support under plates | Side screws
 ---|---|---|---
-Raised | `Raised - printed plates and risers` | Six printed risers | 16 × M6 × 25
-Low | `Original - printed plates` | Four studded rubber feet | 12 × M6 × 16
+Raised | `Raised - printed plates and risers` | Six printed risers | 16 × M6 × 25 mm
+Low | `Original - printed plates` | Four studded rubber feet | 12 × M6 × 16 mm
 
 On the low build, the M6 studs on the four rubber feet replace the outermost screws and washers on the front and rear plates. See [base assembly and clearance](docs/assembly.md#5-fit-the-base).
 

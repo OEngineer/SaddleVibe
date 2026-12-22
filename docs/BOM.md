@@ -10,12 +10,12 @@ Part | Raised | Low
 ---|---:|---:
 Printed risers | 6 | 0
 [uxcell B0DTY4ZQJZ rubber feet](https://www.amazon.com/dp/B0DTY4ZQJZ), Ø30 × 15 mm with M6 × 20 mm studs | 0 | 4 (one pack)
-M6 × 25 socket screws for the sides | 16 | 0
-M6 × 16 socket screws for the sides | 0 | 12
+M6 × 25 mm socket screws for the sides | 16 | 0
+M6 × 16 mm socket screws for the sides | 0 | 12
 M6 side washers, 12 mm OD × 1.6 mm | 16 | 12
 Total shell washers, including 12 for seam and support bolts | 28 | 24
 
-Both builds use the same nine common prints and 16 inserts. The washer total includes the side washers. Keep the four M6 × 25 seam screws and two M6 × 30 support bolts in both builds. On the low build the foot studs replace four corner screws. Omit the washers and spacers at those four holes. See [placement and clearance](assembly.md#5-fit-the-base).
+Both builds use the same nine common prints and 16 inserts. The washer total includes the side washers. Keep the four M6 × 25 mm seam screws and two M6 × 30 mm support bolts in both builds. On the low build the foot studs replace four corner screws. Omit the washers and spacers at those four holes. See [placement and clearance](assembly.md#5-fit-the-base).
 
 ## Print list
 
@@ -55,23 +55,23 @@ Preview | Material | Quantity
 Group | Item | Qty | Fit notes
 ---|---|---:|---
 Shell | M6 short heat-set insert | 16 | CNC Kitchen TC-M6x6.8 • 8.1 mm pilot
-Shell | M6 × 25 side socket screw | 16 | 16.95 mm stack with washer. Check tip clearance.
-Shell | M6 × 30 socket screw • foot | 2 | Calculated length • 3.1 mm beyond locknut
-Shell | M6 × 25 socket screw • seam | 4 | Calculated length • 1.8 mm beyond locknut
+Shell | M6 × 25 mm side socket screw | 16 | 16.95 mm stack with washer. Check tip clearance.
+Shell | M6 × 30 mm socket screw • foot | 2 | Calculated length • 3.1 mm beyond locknut
+Shell | M6 × 25 mm socket screw • seam | 4 | Calculated length • 1.8 mm beyond locknut
 Shell | M6 flat washer | 28 | 12 mm OD × 1.6 mm, one per side screw and two per seam or foot screw
 Shell | M6 nylon insert locknut | 6 | 6 mm tall, one per seam or foot screw
-Support | M6 × 35 socket screw | 4 | Heads above internal plate. About 4 mm past locknut.
+Support | M6 × 35 mm socket screw | 4 | Heads above internal plate. About 4 mm past locknut.
 Support | M6 flat washer | 8 | 12 mm OD × 1.6 mm, two per joint
 Support | M6 nylon insert locknut | 4 | 6 mm tall, below support shelf washer
 Support | Rubber spacer for M6 | 4 | 12 mm OD × 10 mm nominal height
 Motor | SL-3650 motor | 1 | Check ear spacing 54.61 × 50.55 mm and electrical rating
-Motor | M6 × 35 socket screw | 4 | Heads above. About 3.8 mm past locknut.
+Motor | M6 × 35 mm socket screw | 4 | Heads above. About 3.8 mm past locknut.
 Motor | M6 flat washer | 8 | 12 mm OD × 1.6 mm, two per joint
 Motor | M6 hex nut | 8 | Two between plate and ear per joint
 Motor | M6 nylon insert locknut | 4 | 6 mm tall, below each ear washer
 Rail | M6 threaded rod • front | 1 | 62 mm finished length
 Rail | M6 threaded rod • rear | 1 | 70 mm finished length
-Rail | M6 flat washer | 8 | 12 mm OD × 1.4 mm, four per rod
+Rail | M6 flat washer | 8 | 12 mm OD × 1.6 mm, four per rod
 Rail | M6 locknut | 8 | 6 mm modeled height, four per rod
 Power | [5.5 × 2.1 mm DC panel jack with leads and retaining nut](https://www.amazon.com/dp/B0DX1ZQ84K) | 2 | One controller input and one rear motor jack. [Mount in the 12 mm rear opening before splicing](assembly.md#mount-the-rear-power-jack-before-splicing)
 Power | Insulated butt splice connectors | 2 | [One per motor lead](assembly.md#splice-the-motor-leads). Match both wire gauges and current.
@@ -82,6 +82,6 @@ Power | Pre-wired 5.5 × 2.1 mm male barrel plug with two-core cable | 1 | Capti
 Power | Regulated DC supply with mating plug | 1 | Match motor voltage, polarity and starting current
 Power | Cable and protection hardware | 1 | Select wiring, DC disconnect and overcurrent protection for actual load
 
-**Internal hardware subtotal** — 8 socket screws, 8 plain hex nuts, 8 nylon insert locknuts, 8 rail locknuts and 24 flat washers. Keep the two washer thicknesses separate. Shell hardware is additional. The seam and foot lengths are calculated with two 1.6 mm washers per screw.
+**Internal hardware subtotal** — 8 socket screws, 8 plain hex nuts, 8 nylon insert locknuts, 8 rail locknuts and 24 flat washers. All M6 flat washers are 12 mm OD × 1.6 mm thick. Shell hardware is additional. The seam and foot lengths are calculated with two 1.6 mm washers per screw.
 
 [Insert specification](https://cnckitchen.store/products/heat-set-insert-m6-x-6-8-20-pieces) · [Mounting dimensions](M6-shell-mounting.md)

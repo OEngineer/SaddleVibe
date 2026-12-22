@@ -6,8 +6,8 @@
 
 Base | SolidCraft configuration | Support under plates | Side screws
 ---|---|---|---
-Raised | `Raised - printed plates and risers` | Six printed risers | 16 × M6 × 25
-Low | `Original - printed plates` | Four studded rubber feet | 12 × M6 × 16
+Raised | `Raised - printed plates and risers` | Six printed risers | 16 × M6 × 25 mm
+Low | `Original - printed plates` | Four studded rubber feet | 12 × M6 × 16 mm
 
 For the low build, skip the six riser prints. Follow the common steps through section 4, then choose the matching instructions in [section 5](#5-fit-the-base). The center-open configuration is an assembly stage.
 
@@ -19,9 +19,9 @@ For the low build, skip the six riser prints. Follow the common steps through se
 
 ![Two pilot holes in the reinforced test plate](images/M6-heat-insert-test-plate.png)
 
-1. Print **only the 44 × 22 test plate**, flat face down and both raised pads up. Use the intended shell spool, build surface and shell settings. For the P1S starting profile use ABS, a 0.4 nozzle, 0.20 first and subsequent layers, 5 wall loops, 6 top and 6 bottom layers, 30% gyroid and no supports. Start with zero XY hole compensation and 100% model scale.
+1. Print **only the 44 × 22 mm test plate**, flat face down and both raised pads up. Use the intended shell spool, build surface and shell settings. For the P1S starting profile use ABS, a 0.4 mm nozzle, 0.20 mm layer height throughout, 5 wall loops, 6 top and 6 bottom layers, 30% gyroid and no supports. Start with zero XY hole compensation and 100% model scale.
 2. Let the part cool fully. Before installing inserts, measure **both holes** in two perpendicular directions, checking both openings. Use gauge pins if available or the inside jaws of a caliper just past the rim. Record the readings. Check for a tight first layer, taper or ovality before averaging.
-3. Aim for **8.10 diameter** for the [CNC Kitchen TC-M6×6.8 short insert](https://cnckitchen.store/products/heat-set-insert-m6-x-6-8-20-pieces) ([hole size table](https://www.forgent3d.com/en/calculators/clearance-hole-chart)). Use **8.05–8.15** as a suggested workshop screening range, subject to the fit test. This ±0.05 allowance is a project recommendation. Follow the supplier's tolerance if specified for your inserts.
+3. Aim for **8.10 mm diameter** for the [CNC Kitchen TC-M6x6.8 short insert (6.8 mm long)](https://cnckitchen.store/products/heat-set-insert-m6-x-6-8-20-pieces) ([hole size table](https://www.forgent3d.com/en/calculators/clearance-hole-chart)). Use **8.05–8.15 mm** as a suggested workshop screening range, subject to the fit test. This ±0.05 mm allowance is a project recommendation. Follow the supplier's tolerance if specified for your inserts.
 
 ### Correct an undersized or oversized pilot
 
@@ -29,15 +29,15 @@ If only the bed-side lip is tight, correct first-layer squish or elephant-foot c
 
 For a consistent error, change the **diameter** in SolidCraft. Keep the slicer compensation unchanged.
 
-**New InsertPilot = current InsertPilot + (8.10 − mean measured diameter)**
+**New InsertPilot = current InsertPilot + (8.10 mm − mean measured diameter)**
 
-Current CAD | Measured | Change | Next CAD
+Current CAD (mm) | Measured (mm) | Change (mm) | Next CAD (mm)
 ---:|---:|---:|---:
 8.10 | 7.90 | +0.20 | 8.30
 8.10 | 8.25 | −0.15 | 7.95
 
 1. Open [M6 heat insert test plate.sc](../cad/M6%20heat%20insert%20test%20plate.sc) in SolidCraft. In the parameter table change `InsertPilot` to the calculated value with units, for example `8.30 mm`. The cuts already divide by two. Leave `InsertSeatDepth`, `M6Clearance` and `SeamBore` unchanged.
-2. Rebuild, save, export the test plate to a fresh STL and reload it in the slicer. Reprint and measure again against **8.10**, even when the CAD value differs. Use the last CAD value for the next correction. Avoid scaling the whole part or applying a second correction in the slicer.
+2. Rebuild, save, export the test plate to a fresh STL and reload it in the slicer. Reprint and measure again against **8.10 mm**, even when the CAD value differs. Use the last CAD value for the next correction. Avoid scaling the whole part or applying a second correction in the slicer.
 3. Once both pilots measure correctly, heat-set a spare insert in each from the **flat face**. Follow the insert maker's instructions. Let them cool. Both should sit flush and square, accept an M6 screw by hand and stay fixed during a trial clamp. Reject a cracked or bulged pad, a spinning insert or a raised seating face. Resolve the cause and repeat with a fresh coupon if either fails.
 
 ### Release the shells for printing
@@ -49,7 +49,7 @@ Current CAD | Measured | Change | Next CAD
 
 ### Print settings by part
 
-These are starting points for bench fitting on a Bambu P1S with ABS and a 0.4 nozzle. Use 0.20 layers including the first layer, the calibrated filament profile for your spool and gyroid sparse infill unless indicated. Top and bottom counts are solid layers. Check the sliced preview for unsupported spans and add a brim if edges lift.
+These are starting points for bench fitting on a Bambu P1S with ABS and a 0.4 mm nozzle. Use 0.20 mm layers including the first layer, the calibrated filament profile for your spool and gyroid sparse infill unless indicated. Top and bottom counts are solid layers. Check the sliced preview for unsupported spans and add a brim if edges lift.
 
 Part (one of each) | Walls | Top | Bottom | Infill | Orientation and supports
 ---|---:|---:|---:|---:|---
@@ -69,19 +69,19 @@ For Toy Mount Internal, add a local infill modifier at each of the four fork roo
 
 Use a caliper, an insert-setting tool with an M6 tip, matching hex keys, sockets and a second wrench to hold nuts. Have a straightedge and a means of cutting and deburring threaded rod available. Keep the motor disconnected.
 
-**The two end plates are interchangeable.** Print two copies of either end plate or one of each. Rotate one 180° in plan so both centerline holes are 25.4 from the outer ends. Use the revised Rear base, Rear shell, both rear risers and Internal Support Back together. Older rear parts have a different hole pattern.
+**The two end plates are interchangeable.** Print two copies of either end plate or one of each. Rotate one 180° in plan so both centerline holes are 25.4 mm from the outer ends. Use the revised Rear base, Rear shell, both rear risers and Internal Support Back together. Older rear parts have a different hole pattern.
 
 **The two internal supports are identical.** Print two copies of either revised support. Rotate one 180° in plan so each X-brace faces the nearest shell end and the shelves point inward.
 
 **Raised build only — End risers swap diagonally.** Print two Left front risers and two Right front risers to cover all four corners. Rotate one of each 180° in plan. Left front becomes Right rear, and Right front becomes Left rear. Keep the feet flaring outward. Print the two center risers separately.
 
-Lay out the three plates in order. Front is Y = 0 and rear is Y = 254. The two end plates each have a centerline hole. The shorter middle plate spans the shell joint. For the raised build, pair the risers with the corresponding plates by side and hole pattern (3, 2, 3 per side).
+Lay out the three plates in order. Front is Y = 0 mm and rear is Y = 254 mm. The two end plates each have a centerline hole. The shorter middle plate spans the shell joint. For the raised build, pair the risers with the corresponding plates by side and hole pattern (3, 2, 3 per side).
 
 ![Front shell viewed from below with four pilots along each side and an isolated centerline hole](images/flange.png)
 
 1. Recheck the cooled shell pilots against the passing coupon before installing any inserts.
-2. Install eight inserts per shell from the **flat underside**, four per side. Each seat is 8 deep. The raised circular pads face inside. Leave the isolated centerline hole in each shell clear for the support bolt.
-3. Check the two shells together. All four pairs of seam ears should align without forcing the walls. Trial-fit the socket and bolts now. The model allows an 18 OD socket with 60 straight reach. Leave the shells apart for access.
+2. Install eight inserts per shell from the **flat underside**, four per side. Each seat is 8 mm deep. The raised circular pads face inside. Leave the isolated centerline hole in each shell clear for the support bolt.
+3. Check the two shells together. All four pairs of seam ears should align without forcing the walls. Trial-fit the socket and bolts now. The model allows an 18 mm OD socket with 60 mm of straight reach. Leave the shells apart for access.
 
 ### Line both shells for noise reduction
 
@@ -92,7 +92,8 @@ After the inserts cool and the seam fits, separate the shells. Apply [0.08 in (2
 1. Clean and dry the inside panels. Cut separate pieces for the sidewalls, end walls and roof. Test-fit each piece with the backing still on.
 2. Leave the seam, bolt ears, insert pads, support seats and base flanges bare. Keep the roof holes and tool paths clear. Leave bare plastic around the rear jack opening so the retaining nut seats flat.
 3. Peel off the backing and press the adhesive side onto the plastic, foil facing inward. Smooth from the center out. Butt the edges together without overlapping, especially behind the supports.
-4. Trial-fit the internal assembly before closing the shells. Check that the lining clears the motor, plate, fasteners and wiring. Trim any interfering edges and press them down.
+
+When fitting the shells in section 4, check that the lining clears the motor, plate, fasteners and wiring. Trim any interfering edges and press them down.
 
 ### Mount the rear power jack before splicing
 
@@ -107,12 +108,12 @@ After the inserts cool and the seam fits, separate the shells. Apply [0.08 in (2
 
 ![Side elevation with the motor below the green plate and the rail above it](images/stack.png)
 
-The view shows the rear on the left. Sort the **eight ISO 4762 M6 × 35 socket-head cap screws** into two groups. Measure length from under the head. The sums below include the last nut and use the CAD dimensions before any spacer compression.
+The view shows the rear on the left. Sort the **eight ISO 4762 M6 × 35 mm socket-head cap screws** into two groups. Measure length from under the head. The sums below include the last nut and use the CAD dimensions before any spacer compression.
 
 Joint | Stack from head to tip | Total
 ---|---|---:
-Support × 4, head above | 1.6 washer + 7.62 plate + 10 rubber + 4.21 shelf + 1.6 washer + 6 nylon insert locknut | 31.03
-Motor × 4, head above | 1.6 washer + 7.62 plate + two 5.2 nuts + 4 ear + 1.6 washer + 6 nylon insert locknut | 31.22
+Support × 4, head above | 1.6 mm washer + 7.62 mm plate + 10 mm rubber spacer + 4.21 mm shelf + 1.6 mm washer + 6 mm nylon insert locknut | 31.03 mm
+Motor × 4, head above | 1.6 mm washer + 7.62 mm plate + two 5.2 mm nuts + 4 mm ear + 1.6 mm washer + 6 mm nylon insert locknut | 31.22 mm
 
 Install each locknut with the metal face against the washer and the nylon end outward. The 35 mm screws extend about 4.0 mm past the support nuts and 3.8 mm past the motor nuts. Keep both intermediate motor nuts plain. Check that the threads reach both intermediate nuts.
 
@@ -122,17 +123,18 @@ Use a 1.6 mm flat washer under each screw head and another against each 6 mm nyl
 
 Joint | Screw | Stack including washers and locknut | Beyond nut
 ---|---|---|---:
-Seam × 4 | M6 × 25 | 3.2 + 6.9 + 0.2 seam gap + 6.9 + 6 = 23.2 | 1.8
-Support foot × 2 | M6 × 30 | 3.2 + 6.35 base + 6.35 flange + 4.98 foot + 6 = 26.88 | 3.12
+Seam × 4 | M6 × 25 mm | two 1.6 mm washers + two 6.9 mm ears + 0.2 mm seam gap + 6 mm nut = 23.2 mm | 1.8 mm
+Support foot × 2 | M6 × 30 mm | two 1.6 mm washers + 6.35 mm base + 6.35 mm flange + 4.98 mm foot + 6 mm nut = 26.88 mm | 3.12 mm
 
-## 3. Build the suspended plate
+## 3. Assemble the internals on the bench
 
 ![View through the shell showing the X-braced supports, spacers, green internal plate and rail](images/inside.png)
 
-1. Lay out Toy Mount Internal with its two rod holes aligned to the roof holes. The front rod center is about 80.5 from the front end of the **shell**, the rear about 160.5. Mark the front before turning the plate over.
-2. Trial-fit the rods before the motor restricts access. Use the **62 rod at front** and **70 at rear**. At each plate hole put a 1.4 washer against each face with a locknut outside each washer. The model leaves about 2 of rod below the lower nut. Check clearance over the motor. Leave the upper ends free for the roof.
-3. Fit the SL-3650 beneath the plate. Follow the motor row above at each ear. The two nuts between plate and ear establish a 10.4 gap. Verify all four ears seat evenly and the motor leads reach the mounted jack leads with slack.
-4. Align the round upper holes first. The foot slots accommodate the different upper row positions. Put a flat washer under each of the four M6 × 35 screw heads. Insert the screws from the top of Toy Mount Internal, down through the rubber spacers and support shelves. Fit a flat washer and nylon insert locknut under each shelf, nylon facing down. Check the plate is level and the feet sit flat.
+Build the complete internal assembly outside the shells. Leave the attachment rail off until both rods pass through the roof.
+
+1. **Attach both M6 threaded rods to Toy Mount Internal.** Mark the front of the plate. The rod centers are about 80.5 and 160.5 mm from the front of the shell. Fit the **62 mm rod at the front** and the **70 mm rod at the rear**. On each rod, clamp the plate between two 1.6 mm washers with a locknut outside each washer. With the plate in its modeled position, leave 1.8 mm of rod below the lower nut. Leave both upper ends bare.
+2. **Bolt the motor underneath the plate.** Use four M6 × 35 mm screws, heads and washers on top. Fit two plain nuts on each screw between the plate and the motor ear to set the 10.4 mm gap. Secure each ear with a washer and nylon insert locknut. Check that all four ears seat evenly, the rod ends clear the motor and the leads reach the rear jack with slack.
+3. **Bolt on both end supports.** Face each X-brace toward its shell end with the shelves pointing inward. Align the round upper holes first. Install the other four M6 × 35 mm screws from above, each with a washer under the head. Pass each screw through the plate, rubber spacer and shelf. Fit a washer and locknut below each shelf, nylon facing down. Check that the plate is level and both support feet sit flat.
 
 ### Splice the motor leads
 
@@ -144,24 +146,38 @@ Keep the power disconnected. Confirm the rear jack nut is installed before cutti
 4. Gently tug each wire separately. Check that no copper or loose strands are exposed. Secure the insulated splices to the fixed side of the assembly, away from the foil lining and clamping faces. Leave the motor loop free to flex.
 5. With power still disconnected, check continuity from each plug contact to its intended motor connection where accessible. A motor winding can conduct between the two leads, so a continuity beep across the assembled jack alone cannot diagnose a short.
 
-## 4. Close the seam and fit the rail
+## 4. Fit the shells and pivot the end plates
 
-1. Rehearse the fit with the base off. Bring the shells around the suspended assembly, guiding the rods through the 10.4 roof holes. If the studs prevent entry, back them out and feed them through the roof with the plate supported. Confirm access to the lower nuts before fastening. Watch the jack leads and both splices as the shells come together. Check that the rear support clears the jack and the wire loop stays free.
-2. Align the four 6.9 seam bores. Fit one M6 × 25 from the front with two washers and a rear nylon insert locknut per pair of ears, two low and two high. Each pair totals 13.8 before washers and nut. Check tool access and tip clearance. Tighten progressively, keeping the joint even and the cable clear.
-3. Above the roof, thread a locknut and then a 1.4 washer onto each rod. Lower the rail onto the washers, matching its deeper rear mounting section to the longer rod. Fit a washer and locknut in each upper recess. Each rod now has four washers and four locknuts.
-4. The shell is outside the rod clamping stack. Check that the lower rail nuts clear the roof and the rods clear the hole edges. The saved assembly places the rail underside at Z = 136 and the roof at Z = 127. Check the hardware in that gap as well as the rail.
+1. **Slide the assembled internals into one shell half.** Guide the corresponding rod through its 10.4 mm roof hole as the support enters the shell. For example, if starting with the rear shell, guide the longer rod through first. Keep the assembly supported and the jack leads slack.
+2. **Slide the second shell half over the other rod.** Guide the free rod through the second roof hole and bring the seam ears together. Keep the rods fastened to the plate. Check that the rear support clears the jack and the wire loop and splices are clear of the seam.
+3. **Start just one M6 × 30 mm bolt per end plate.** Support the joined shells upside down with the protruding rods clear of the bench. Leave the center plate, side screws, risers and rubber feet off. At each end, put a 1.6 mm washer under the bolt head and pass the bolt through the end plate’s centerline hole, the shell flange and the slot in the internal support foot. Fit the inside washer and start the nylon insert locknut by hand.
+4. **Swing the end plate away from the body** around that single bolt to expose the inside nut. Check that the 12 mm OD washer covers the slot. Hold the nut with a wrench and snug the bolt while you have access. Leave enough freedom to swing the plate back. Repeat at the other end.
+5. Align the four 6.9 mm seam bores. Fit one M6 × 25 mm from the front with two washers and a rear nylon insert locknut per pair of ears, two low and two high. Each pair totals 13.8 mm before washers and nut. Check tool access and tip clearance. Tighten progressively, keeping the joint even and the cable clear.
+6. Swing both end plates back into place. Align all six side holes on each plate with their inserts. Finish tightening the two centerline bolts before installing any side hardware.
+
+**Check the support feet before fitting the side hardware.** The front and rear axes are at Y = 25.400 mm and Y = 228.600 mm. The 6.6 × 7.552 mm foot slots put the front bolt toward the center of the saddle and the rear bolt toward the rear wall. The bare support-to-wall gaps are 5.94 mm front and 6.90 mm rear. One 0.08 in layer on each end wall leaves about **3.91 mm front and 4.86 mm rear**. Verify at least 2 mm between each support and the installed lining.
 
 ## 5. Fit the base
 
-1. Support the shell upside down without loading the rail. Start the front and rear plates. At each end run an M6 × 30 with a washer from below through the plate, shell flange and support foot. Fit the second washer and nylon insert locknut inside while the center remains open. The front and rear axes are at Y = 25.400 and 228.600. The 6.6 × 7.552 foot slots put the front bolt toward the center of the saddle and the rear bolt toward the rear wall. Check that the 12 OD washers cover the slots before tightening. The bare support-to-wall gaps are 5.94 mm front and 6.90 mm rear. One 0.08 in layer on each end wall leaves about **3.91 mm front and 4.86 mm rear**. Verify at least 2 mm between each support and the installed lining.
+1. Keep the center open and both end plates aligned. Check that each support foot is clamped and the plates sit flat against the flanges.
 2. Start all threads by hand. Fit one 12 mm OD × 1.6 mm washer under each side screw head. Choose the end hardware for your build.
 
-   - **Raised** — Seat the end risers against the plates with the feet flaring outward. Start three M6 × 25 screws per side on each end plate through the riser and plate.
-   - **Low** — Use two [uxcell B0DTY4ZQJZ feet](https://www.amazon.com/dp/B0DTY4ZQJZ) per end plate. Use the pair of side holes closest to the outer end, 17 mm from each side and 15.875 mm from the end. Thread each M6 × 20 stud through the plate into the shell insert until the 30 mm diameter rubber face seats directly against the plate. **No washer or spacer goes under a rubber foot.** Fit M6 × 16 screws with washers in the other four side holes on each end plate.
+   - **Raised** — Seat the end risers against the plates with the feet flaring outward. Start three M6 × 25 mm screws per side on each end plate through the riser and plate.
+   - **Low** — Use two [uxcell B0DTY4ZQJZ feet](https://www.amazon.com/dp/B0DTY4ZQJZ) per end plate. Use the pair of side holes closest to the outer end, 17 mm from each side and 15.875 mm from the end. Thread each M6 × 20 mm stud through the plate into the shell insert until the 30 mm diameter rubber face seats directly against the plate. **No washer or spacer goes under a rubber foot.** Fit M6 × 16 mm screws with washers in the other four side holes on each end plate.
 
 3. Before closing the center, check the internal nuts, rods, wiring and screw tips. Both side screw lengths reach 8.05 mm into the through-pilots. On the low build, the longer foot studs project **5.65 mm beyond the pads**. Verify that all four studs clear the lining and wiring and that each foot clamps its plate without spinning on the stud.
-4. Fit the center plate with two screws and washers per side. Use M6 × 25 through the center risers for the raised build or M6 × 16 through the plate alone for the low build. Snug evenly. Count **16 side screws** on the raised build or **12 side screws and four studded feet** on the low build. Both use two M6 × 30 centerline support bolts.
+4. Fit the center plate with two screws and washers per side. Use M6 × 25 mm through the center risers for the raised build or M6 × 16 mm through the plate alone for the low build. Snug evenly. Count **16 side screws** on the raised build or **12 side screws and four studded feet** on the low build. Both use two M6 × 30 mm centerline support bolts.
 5. **Low build only** — Set the assembly on a flat surface. The 15 mm feet leave 7.4 mm below the screw heads before compression. Check that all four feet bear evenly, the hardware clears the surface and the plates stay clamped as the rubber settles.
+
+### Fit the attachment rail
+
+Turn the assembly upright. The two locknuts directly under the toy mount (the attachment rail) go on **flat metal face up, nylon insert down toward the roof**.
+
+1. From above, use a nutdriver or socket to thread one M6 locknut onto each exposed rod, nylon end first. Leave the flat face up to support the washer.
+2. Slide a 1.6 mm washer onto each flat face. Lower the rail onto the washers with its deeper rear mounting section over the longer rod.
+3. Fit a 1.6 mm washer and locknut in each upper recess, flat face down against the washer. The rods extend about 2.35 mm beyond the front locknut and 2.85 mm beyond the rear locknut. Each rod now has four washers and four locknuts.
+
+The shell is outside the rod clamping stack. Check that the lower rail nuts clear the roof and the rods clear the hole edges. The rail underside at Z = 136 mm and the roof at Z = 127 mm leave a 9 mm gap. A 1.6 mm washer and a 6 mm locknut leave **1.4 mm of nominal clearance** above the roof. Verify the gap and thread engagement on both rods.
 
 ## 6. Wire the external PWM controller
 
