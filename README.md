@@ -2,7 +2,12 @@
 
 This repository contains a printable saddle with a suspended motor plate, a removable attachment rail and a segmented base. Both builds use the same three base plates, M6 shell inserts and extended seam ears.
 
-**[Build it](docs/assembly.md)** · [Illustrated parts list](docs/BOM.md) · [BOM workbook](docs/BOM.xlsx) · [PWM controller wiring](docs/assembly.md#6-wire-the-external-pwm-controller)
+<p align="center">
+  <a href="docs/assembly.md#silicone-mat-with-the-tremor-bridge"><img src="docs/images/saddlevibe.png" width="360" alt="Raised SaddleVibe with a red silicone mat and Tremor Bridge attachment"></a><br>
+  <em>Raised build with the silicone mat and optional Tremor “Bridge” attachment</em>
+</p>
+
+**[Build it](docs/assembly.md)** · [Illustrated parts list](docs/BOM.md) · [BOM workbook](docs/BOM.xlsx) · [Silicone mat](docs/assembly.md#cut-the-silicone-mat) · [PWM controller wiring](docs/assembly.md#6-wire-the-external-pwm-controller)
 
 **[Print it](parts/)** · [STL files](parts/stl/) · [STEP files](parts/step/) · [Slicer settings](docs/assembly.md#print-settings-by-part)
 

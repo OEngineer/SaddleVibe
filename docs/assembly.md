@@ -179,6 +179,20 @@ Turn the assembly upright. The two locknuts directly under the toy mount (the at
 
 The shell is outside the rod clamping stack. Check that the lower rail nuts clear the roof and the rods clear the hole edges. The rail underside at Z = 136 mm and the roof at Z = 127 mm leave a 9 mm gap. A 1.6 mm washer and a 6 mm locknut leave **1.4 mm of nominal clearance** above the roof. Verify the gap and thread engagement on both rods.
 
+### Cut the silicone mat
+
+1. Start with one [15 × 15 in silicone mat](https://www.amazon.com/dp/B0D2R7VY3H) (381 × 381 mm). Keep one side at full length and trim the other to **9.5 in (241.3 mm)**. The finished mat measures **15 × 9.5 in (381 × 241.3 mm)**.
+2. Mark the slot **off-center**, with its long axis parallel to the 9.5 in edges. Position the mat on your assembly to determine the offset before cutting.
+3. Cut the slot **145 mm long × 40 mm wide**. Measure the full length from tip to tip, including both rounded ends. Measure the width between the straight edges. For semicircular ends, use a 20 mm radius with the arc centers 105 mm apart.
+
+![Red silicone mat with a ruler above the off-center rounded slot](images/silicone-mat.jpg)
+
+### Silicone mat with the Tremor Bridge
+
+The photo shows the raised build. The mat’s 15 in dimension runs over the top and down both sides of the shell. The optional Tremor “Bridge” silicone attachment runs lengthwise along the top, with its flange covering the slot.
+
+[![Raised black saddle with the red silicone mat draped over both sides and the Tremor Bridge on top](images/silicone-mat-bridge.jpg)](images/silicone-mat-bridge.jpg)
+
 ## 6. Wire the external PWM controller
 
 The example build uses a [BOJACK PWM controller](https://www.amazon.com/dp/B09P6CMRC9) in a project box. A second 5.5 × 2.1 mm panel jack accepts the DC supply. A captive cable exits through a PG7 gland and ends in a pre-wired male plug for the saddle. Inside the saddle, the rear jack leads connect to the motor with two insulated crimp splices.

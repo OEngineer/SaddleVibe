@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Assembly](assembly.md) · [Excel workbook](BOM.xlsx)
 
-The detailed tables below use the raised build. For the low build, apply the substitutions below or use the **Base options** workbook tab. The coupon is extra. The workbook keeps the original shopping list on Sheet1 for price and link history only. The mat and bridge are optional historical purchases. Exclude the old backing strips, ¼-20 inserts and accessory rail duplicate.
+The detailed tables below use the raised build. For the low build, apply the substitutions below or use the **Base options** workbook tab. The coupon is extra. The workbook keeps the original shopping list on Sheet1 for price and link history only. The [Tremor “Bridge” silicone attachment shown on the raised build](assembly.md#silicone-mat-with-the-tremor-bridge) is optional. Exclude the old backing strips, ¼-20 inserts and accessory rail duplicate.
 
 ## Base options
 
@@ -47,6 +47,12 @@ Preview | File | Qty | Location
 Preview | Material | Quantity
 ---|---|---
 <img src="images/butyl-lining.jpg" width="160" alt="Butyl lining inside a shell"> | [Self-adhesive butyl rubber sheets, 0.08 in (2.03 mm)](https://www.amazon.com/dp/B0DGZK1W3N) | Enough for [one layer inside both shells](assembly.md#line-both-shells-for-noise-reduction). Cut to fit for noise reduction.
+
+## Silicone mat
+
+Preview | Material | Quantity
+---|---|---
+<img src="images/silicone-mat.jpg" width="132" alt="Trimmed silicone mat with a rounded slot"> | [15 × 15 in silicone mat](https://www.amazon.com/dp/B0D2R7VY3H) | One mat for either base. [Trim to 15 × 9.5 in and cut an off-center 145 × 40 mm slot](assembly.md#cut-the-silicone-mat).
 
 ## Hardware and electrical parts
 
