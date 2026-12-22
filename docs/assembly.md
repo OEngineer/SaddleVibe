@@ -1,6 +1,15 @@
-# Raised M6 saddle assembly manual
+# SaddleVibe M6 assembly manual
 
 [Overview](../README.md) · [Illustrated BOM](BOM.md) · [Workbook](BOM.xlsx)
+
+## Choose a base
+
+Base | SolidCraft configuration | Support under plates | Side screws
+---|---|---|---
+Raised | `Raised - printed plates and risers` | Six printed risers | 16 × M6 × 25
+Low | `Original - printed plates` | Four studded rubber feet | 12 × M6 × 16
+
+For the low build, skip the six riser prints. Follow the common steps through section 4, then choose the matching instructions in [section 5](#5-fit-the-base). The center-open configuration is an assembly stage.
 
 ## 1. Print the test plate first
 
@@ -64,9 +73,9 @@ Use a caliper, an insert-setting tool with an M6 tip, matching hex keys, sockets
 
 **The two internal supports are identical.** Print two copies of either revised support. Rotate one 180° in plan so each X-brace faces the nearest shell end and the shelves point inward.
 
-**End risers swap diagonally.** Print two Left front risers and two Right front risers to cover all four corners. Rotate one of each 180° in plan. Left front becomes Right rear, and Right front becomes Left rear. Keep the feet flaring outward. Print the two center risers separately.
+**Raised build only — End risers swap diagonally.** Print two Left front risers and two Right front risers to cover all four corners. Rotate one of each 180° in plan. Left front becomes Right rear, and Right front becomes Left rear. Keep the feet flaring outward. Print the two center risers separately.
 
-Lay out the three plates in order. Front is Y = 0 and rear is Y = 254. The two end plates each have a centerline hole. The shorter middle plate spans the shell joint. Pair the risers with the corresponding plates by side and hole pattern (3, 2, 3 per side).
+Lay out the three plates in order. Front is Y = 0 and rear is Y = 254. The two end plates each have a centerline hole. The shorter middle plate spans the shell joint. For the raised build, pair the risers with the corresponding plates by side and hole pattern (3, 2, 3 per side).
 
 ![Front shell viewed from below with four pilots along each side and an isolated centerline hole](images/flange.png)
 
@@ -142,11 +151,17 @@ Keep the power disconnected. Confirm the rear jack nut is installed before cutti
 3. Above the roof, thread a locknut and then a 1.4 washer onto each rod. Lower the rail onto the washers, matching its deeper rear mounting section to the longer rod. Fit a washer and locknut in each upper recess. Each rod now has four washers and four locknuts.
 4. The shell is outside the rod clamping stack. Check that the lower rail nuts clear the roof and the rods clear the hole edges. The saved assembly places the rail underside at Z = 136 and the roof at Z = 127. Check the hardware in that gap as well as the rail.
 
-## 5. Fit the base and risers
+## 5. Fit the base
 
 1. Support the shell upside down without loading the rail. Start the front and rear plates. At each end run an M6 × 30 with a washer from below through the plate, shell flange and support foot. Fit the second washer and nylon insert locknut inside while the center remains open. The front and rear axes are at Y = 25.400 and 228.600. The 6.6 × 7.552 foot slots put the front bolt toward the center of the saddle and the rear bolt toward the rear wall. Check that the 12 OD washers cover the slots before tightening. The bare support-to-wall gaps are 5.94 mm front and 6.90 mm rear. One 0.08 in layer on each end wall leaves about **3.91 mm front and 4.86 mm rear**. Verify at least 2 mm between each support and the installed lining.
-2. Seat the end risers over their plates, feet flaring outward. Start three side screws per riser into the shell inserts. The raised stack under each screw head is **9 riser + 6.35 plate = 15.35**, plus any washer. Add the required insert engagement and verify tip clearance on the coupon. Keep these screws separate from the internal M6 × 35s.
-3. Check the internal nuts, rod clearances and cable route through the open center. Fit the center plate and both center risers with two screws per side. Start all threads by hand and snug evenly. Count **16 side screws and two foot bolts**.
+2. Start all threads by hand. Fit one 12 mm OD × 1.6 mm washer under each side screw head. Choose the end hardware for your build.
+
+   - **Raised** — Seat the end risers against the plates with the feet flaring outward. Start three M6 × 25 screws per side on each end plate through the riser and plate.
+   - **Low** — Use two [uxcell B0DTY4ZQJZ feet](https://www.amazon.com/dp/B0DTY4ZQJZ) per end plate. Use the pair of side holes closest to the outer end, 17 mm from each side and 15.875 mm from the end. Thread each M6 × 20 stud through the plate into the shell insert until the 30 mm diameter rubber face seats directly against the plate. **No washer or spacer goes under a rubber foot.** Fit M6 × 16 screws with washers in the other four side holes on each end plate.
+
+3. Before closing the center, check the internal nuts, rods, wiring and screw tips. Both side screw lengths reach 8.05 mm into the through-pilots. On the low build, the longer foot studs project **5.65 mm beyond the pads**. Verify that all four studs clear the lining and wiring and that each foot clamps its plate without spinning on the stud.
+4. Fit the center plate with two screws and washers per side. Use M6 × 25 through the center risers for the raised build or M6 × 16 through the plate alone for the low build. Snug evenly. Count **16 side screws** on the raised build or **12 side screws and four studded feet** on the low build. Both use two M6 × 30 centerline support bolts.
+5. **Low build only** — Set the assembly on a flat surface. The 15 mm feet leave 7.4 mm below the screw heads before compression. Check that all four feet bear evenly, the hardware clears the surface and the plates stay clamped as the rubber settles.
 
 ## 6. Wire the external PWM controller
 
@@ -192,7 +207,9 @@ Strip conductors to suit the terminals. Clamp the copper securely with no expose
 - [ ] With power disconnected, verify the output plug maps to the intended motor terminals and the supply goes only to DC IN.
 - [ ] The knob turns freely, the box is closed, the cable gland grips the jacket and the disconnect is accessible.
 
-- [ ] All six risers sit flat. Plates meet without bowing and no inserts spin or lift.
+- [ ] Raised build — All six risers sit flat.
+- [ ] Low build — All four rubber feet bear evenly and all screw heads clear the surface.
+- [ ] Both builds — Plates meet without bowing and no inserts spin or lift.
 - [ ] All nuts have full engagement. No screw tips foul the housing, cable or roof.
 - [ ] The rail clears the shell under gentle hand movement. No rod rubs a roof hole.
 - [ ] The jack nut is secure, polarity is recorded, both crimps are insulated and the wires have strain relief. No wire crosses a clamping face.

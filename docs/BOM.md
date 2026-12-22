@@ -1,8 +1,21 @@
-# Raised saddle bill of materials
+# SaddleVibe bill of materials
 
 [Overview](../README.md) · [Assembly](assembly.md) · [Excel workbook](BOM.xlsx)
 
-Quantities cover one raised M6 assembly. The coupon is extra. The workbook keeps the original shopping list on Sheet1 for price and link history only. The mat and bridge are optional historical purchases. Exclude the old backing strips, ¼-20 inserts and accessory rail duplicate.
+The detailed tables below use the raised build. For the low build, apply the substitutions below or use the **Base options** workbook tab. The coupon is extra. The workbook keeps the original shopping list on Sheet1 for price and link history only. The mat and bridge are optional historical purchases. Exclude the old backing strips, ¼-20 inserts and accessory rail duplicate.
+
+## Base options
+
+Part | Raised | Low
+---|---:|---:
+Printed risers | 6 | 0
+[uxcell B0DTY4ZQJZ rubber feet](https://www.amazon.com/dp/B0DTY4ZQJZ), Ø30 × 15 mm with M6 × 20 mm studs | 0 | 4 (one pack)
+M6 × 25 socket screws for the sides | 16 | 0
+M6 × 16 socket screws for the sides | 0 | 12
+M6 side washers, 12 mm OD × 1.6 mm | 16 | 12
+Total shell washers, including 12 for seam and support bolts | 28 | 24
+
+Both builds use the same nine common prints and 16 inserts. The washer total includes the side washers. Keep the four M6 × 25 seam screws and two M6 × 30 support bolts in both builds. On the low build the foot studs replace four corner screws. Omit the washers and spacers at those four holes. See [placement and clearance](assembly.md#5-fit-the-base).
 
 ## Print list
 
@@ -13,9 +26,9 @@ Quantities cover one raised M6 assembly. The coupon is extra. The workbook keeps
 Preview | File | Qty | Location
 ---|---|---:|---
 <img src="images/M6-heat-insert-test-plate.png" width="132" alt="M6 heat insert test plate"> | [M6 heat insert test plate](../parts/stl/M6%20heat%20insert%20test%20plate.stl) | 1 per trial | Print first. Allow two spare inserts per fit test.
-<img src="images/Front-base.png" width="132" alt="Front base"> | [Front base](../parts/stl/Front%20base.stl) | 1 | Six side screws + front foot
+<img src="images/Front-base.png" width="132" alt="Front base"> | [Front base](../parts/stl/Front%20base.stl) | 1 | Six side holes + front support bolt
 <img src="images/Center-base.png" width="132" alt="Center base"> | [Center base](../parts/stl/Center%20base.stl) | 1 | Four side screws across seam
-<img src="images/Rear-base.png" width="132" alt="Rear base"> | [Rear base](../parts/stl/Rear%20base.stl) | 1 | Six side screws + rear foot
+<img src="images/Rear-base.png" width="132" alt="Rear base"> | [Rear base](../parts/stl/Rear%20base.stl) | 1 | Six side holes + rear support bolt
 <img src="images/Front-shell.png" width="132" alt="Front shell"> | [Front shell](../parts/stl/Front%20shell.stl) | 1 | Eight inserts
 <img src="images/Rear-shell.png" width="132" alt="Rear shell"> | [Rear shell](../parts/stl/Rear%20shell.stl) | 1 | Eight inserts
 <img src="images/Internal-Support-Front.png" width="132" alt="Internal Support Front"> | [Internal Support Front](../parts/stl/Internal%20Support%20Front.stl) | 1 | Two spacers at top
@@ -42,10 +55,10 @@ Preview | Material | Quantity
 Group | Item | Qty | Fit notes
 ---|---|---:|---
 Shell | M6 short heat-set insert | 16 | CNC Kitchen TC-M6x6.8 • 8.1 mm pilot
-Shell | M6 side screw | 16 | Measure through 15.35 mm plus washers before engagement
+Shell | M6 × 25 side socket screw | 16 | 16.95 mm stack with washer. Check tip clearance.
 Shell | M6 × 30 socket screw • foot | 2 | Calculated length • 3.1 mm beyond locknut
 Shell | M6 × 25 socket screw • seam | 4 | Calculated length • 1.8 mm beyond locknut
-Shell | M6 flat washer | 12 | 12 mm OD × 1.6 mm, two per seam or foot screw
+Shell | M6 flat washer | 28 | 12 mm OD × 1.6 mm, one per side screw and two per seam or foot screw
 Shell | M6 nylon insert locknut | 6 | 6 mm tall, one per seam or foot screw
 Support | M6 × 35 socket screw | 4 | Heads above internal plate. About 4 mm past locknut.
 Support | M6 flat washer | 8 | 12 mm OD × 1.6 mm, two per joint
