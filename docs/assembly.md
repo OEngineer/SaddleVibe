@@ -1,12 +1,12 @@
 # Raised M6 saddle assembly manual
 
-[Overview](../README.md) · [Illustrated BOM](BOM.md) · [Workbook](../Tapered%20Saddle/BOM.xlsx)
+[Overview](../README.md) · [Illustrated BOM](BOM.md) · [Workbook](BOM.xlsx)
 
 ## 1. Print the test plate first
 
 **Leave both shells off the build plate until the coupon passes the measurement and insert checks below.** All dimensions are in millimetres.
 
-[Download the M6 heat insert test plate STL](../Tapered%20Saddle/P1S%20parts/STL/M6%20heat%20insert%20test%20plate.stl)
+[Download the M6 heat insert test plate STL](../parts/stl/M6%20heat%20insert%20test%20plate.stl)
 
 ![Two pilot holes in the reinforced test plate](images/M6-heat-insert-test-plate.png)
 
@@ -27,7 +27,7 @@ Current CAD | Measured | Change | Next CAD
 8.10 | 7.90 | +0.20 | 8.30
 8.10 | 8.25 | −0.15 | 7.95
 
-1. Open [M6 heat insert test plate.sc](../Tapered%20Saddle/Parametric/M6%20heat%20insert%20test%20plate.sc) in SolidCraft. In the parameter table change `InsertPilot` to the calculated value with units, for example `8.30 mm`. The cuts already divide by two. Leave `InsertSeatDepth`, `M6Clearance` and `SeamBore` unchanged.
+1. Open [M6 heat insert test plate.sc](../cad/M6%20heat%20insert%20test%20plate.sc) in SolidCraft. In the parameter table change `InsertPilot` to the calculated value with units, for example `8.30 mm`. The cuts already divide by two. Leave `InsertSeatDepth`, `M6Clearance` and `SeamBore` unchanged.
 2. Rebuild, save, export the test plate to a fresh STL and reload it in the slicer. Reprint and measure again against **8.10**, even when the CAD value differs. Use the last CAD value for the next correction. Avoid scaling the whole part or applying a second correction in the slicer.
 3. Once both pilots measure correctly, heat-set a spare insert in each from the **flat face**. Follow the insert maker's instructions. Let them cool. Both should sit flush and square, accept an M6 screw by hand and stay fixed during a trial clamp. Reject a cracked or bulged pad, a spinning insert or a raised seating face. Resolve the cause and repeat with a fresh coupon if either fails.
 
@@ -35,8 +35,8 @@ Current CAD | Measured | Change | Next CAD
 
 - [ ] Both cooled pilots meet the dimensional check and both installed inserts pass the fit check.
 - [ ] Record the successful CAD diameter, material and slicer profile. Repeat the coupon if changing material, orientation or hole compensation.
-- [ ] Open [Tapered Saddle - base configurations.sc](../Tapered%20Saddle/Parametric/Tapered%20Saddle%20-%20base%20configurations.sc). Set its **separate** `InsertPilot` to the successful **CAD value**. This updates eight holes in each shell. The two documents do not synchronize.
-- [ ] Save both designs and [regenerate the STEP and STL files](../Tapered%20Saddle/P1S%20parts/README.md). Reload both new shells and re-slice. Check the preview for eight open side pilots per half, free of support material. Previously sliced files retain the old dimensions.
+- [ ] Open [SaddleVibe.sc](../cad/SaddleVibe.sc). Set its **separate** `InsertPilot` to the successful **CAD value**. This updates eight holes in each shell. The two documents do not synchronize.
+- [ ] Save both designs and [regenerate the STEP and STL files](../parts/README.md). Reload both new shells and re-slice. Check the preview for eight open side pilots per half, free of support material. Previously sliced files retain the old dimensions.
 
 ### Print settings by part
 

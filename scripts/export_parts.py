@@ -9,8 +9,9 @@ import subprocess
 import tempfile
 from collections import Counter
 
-HERE = Path(__file__).resolve().parent
-CAD = HERE.parent / "Parametric"
+ROOT = Path(__file__).resolve().parents[1]
+CAD = ROOT / "cad"
+OUTPUT = ROOT / "parts"
 CLI = (os.environ.get("SOLIDCRAFT_CLI") or shutil.which("solidcraft-cli")
        or "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli")
 CONFIG = "Raised - printed plates and risers"
@@ -61,20 +62,21 @@ def check(stage, name):
 
 def main():
     # Keep existing exports intact until every new file passes validation.
-    with tempfile.TemporaryDirectory(dir=HERE) as tmp:
+    OUTPUT.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=OUTPUT) as tmp:
         stage = Path(tmp)
-        export(stage, CAD / "Tapered Saddle - base configurations.sc", PARTS, CONFIG)
+        export(stage, CAD / "SaddleVibe.sc", PARTS, CONFIG)
         export(stage, CAD / f"{PLATE}.sc", [PLATE])
         names = PARTS + [PLATE]
         for name in names:
             check(stage, name)
         for ext in ("step", "stl"):
-            folder = HERE / ext.upper()
+            folder = OUTPUT / ext
             folder.mkdir(exist_ok=True)
             for name in names:
                 path = stage / f"{name}.{ext}"
                 path.replace(folder / path.name)
-        print(f"Exported {len(names)} pairs under {HERE}")
+        print(f"Exported {len(names)} pairs under {OUTPUT}")
 
 
 if __name__ == "__main__":

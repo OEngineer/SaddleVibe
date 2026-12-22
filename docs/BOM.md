@@ -1,6 +1,6 @@
 # Raised saddle bill of materials
 
-[Overview](../README.md) · [Assembly](assembly.md) · [Excel workbook](../Tapered%20Saddle/BOM.xlsx)
+[Overview](../README.md) · [Assembly](assembly.md) · [Excel workbook](BOM.xlsx)
 
 Quantities cover one raised M6 assembly. The coupon is extra. The workbook keeps the original shopping list on Sheet1 for price and link history only. The mat and bridge are optional historical purchases. Exclude the old backing strips, ¼-20 inserts and accessory rail duplicate.
 
@@ -12,22 +12,22 @@ Quantities cover one raised M6 assembly. The coupon is extra. The workbook keeps
 
 Preview | File | Qty | Location
 ---|---|---:|---
-<img src="images/M6-heat-insert-test-plate.png" width="132" alt="M6 heat insert test plate"> | [M6 heat insert test plate](../Tapered%20Saddle/P1S%20parts/STL/M6%20heat%20insert%20test%20plate.stl) | 1 per trial | Print first. Allow two spare inserts per fit test.
-<img src="images/Front-base.png" width="132" alt="Front base"> | [Front base](../Tapered%20Saddle/P1S%20parts/STL/Front%20base.stl) | 1 | Six side screws + front foot
-<img src="images/Center-base.png" width="132" alt="Center base"> | [Center base](../Tapered%20Saddle/P1S%20parts/STL/Center%20base.stl) | 1 | Four side screws across seam
-<img src="images/Rear-base.png" width="132" alt="Rear base"> | [Rear base](../Tapered%20Saddle/P1S%20parts/STL/Rear%20base.stl) | 1 | Six side screws + rear foot
-<img src="images/Front-shell.png" width="132" alt="Front shell"> | [Front shell](../Tapered%20Saddle/P1S%20parts/STL/Front%20shell.stl) | 1 | Eight inserts
-<img src="images/Rear-shell.png" width="132" alt="Rear shell"> | [Rear shell](../Tapered%20Saddle/P1S%20parts/STL/Rear%20shell.stl) | 1 | Eight inserts
-<img src="images/Internal-Support-Front.png" width="132" alt="Internal Support Front"> | [Internal Support Front](../Tapered%20Saddle/P1S%20parts/STL/Internal%20Support%20Front.stl) | 1 | Two spacers at top
-<img src="images/Internal-Support-Back.png" width="132" alt="Internal Support Back"> | [Internal Support Back](../Tapered%20Saddle/P1S%20parts/STL/Internal%20Support%20Back.stl) | 1 | Two spacers at top
-<img src="images/Toy-Mount-Internal.png" width="132" alt="Toy Mount Internal"> | [Toy Mount Internal](../Tapered%20Saddle/P1S%20parts/STL/Toy%20Mount%20Internal.stl) | 1 | Motor below, rods above
-<img src="images/Full-length-attachment-rail.png" width="132" alt="Full-length attachment rail"> | [Full-length attachment rail](../Tapered%20Saddle/P1S%20parts/STL/Full-length%20attachment%20rail.stl) | 1 | One rail only
-<img src="images/Left-front-riser.png" width="132" alt="Left front riser"> | [Left front riser](../Tapered%20Saddle/P1S%20parts/STL/Left%20front%20riser.stl) | 1 | Match side and base segment
-<img src="images/Left-center-riser.png" width="132" alt="Left center riser"> | [Left center riser](../Tapered%20Saddle/P1S%20parts/STL/Left%20center%20riser.stl) | 1 | Match side and base segment
-<img src="images/Left-rear-riser.png" width="132" alt="Left rear riser"> | [Left rear riser](../Tapered%20Saddle/P1S%20parts/STL/Left%20rear%20riser.stl) | 1 | Match side and base segment
-<img src="images/Right-front-riser.png" width="132" alt="Right front riser"> | [Right front riser](../Tapered%20Saddle/P1S%20parts/STL/Right%20front%20riser.stl) | 1 | Match side and base segment
-<img src="images/Right-center-riser.png" width="132" alt="Right center riser"> | [Right center riser](../Tapered%20Saddle/P1S%20parts/STL/Right%20center%20riser.stl) | 1 | Match side and base segment
-<img src="images/Right-rear-riser.png" width="132" alt="Right rear riser"> | [Right rear riser](../Tapered%20Saddle/P1S%20parts/STL/Right%20rear%20riser.stl) | 1 | Match side and base segment
+<img src="images/M6-heat-insert-test-plate.png" width="132" alt="M6 heat insert test plate"> | [M6 heat insert test plate](../parts/stl/M6%20heat%20insert%20test%20plate.stl) | 1 per trial | Print first. Allow two spare inserts per fit test.
+<img src="images/Front-base.png" width="132" alt="Front base"> | [Front base](../parts/stl/Front%20base.stl) | 1 | Six side screws + front foot
+<img src="images/Center-base.png" width="132" alt="Center base"> | [Center base](../parts/stl/Center%20base.stl) | 1 | Four side screws across seam
+<img src="images/Rear-base.png" width="132" alt="Rear base"> | [Rear base](../parts/stl/Rear%20base.stl) | 1 | Six side screws + rear foot
+<img src="images/Front-shell.png" width="132" alt="Front shell"> | [Front shell](../parts/stl/Front%20shell.stl) | 1 | Eight inserts
+<img src="images/Rear-shell.png" width="132" alt="Rear shell"> | [Rear shell](../parts/stl/Rear%20shell.stl) | 1 | Eight inserts
+<img src="images/Internal-Support-Front.png" width="132" alt="Internal Support Front"> | [Internal Support Front](../parts/stl/Internal%20Support%20Front.stl) | 1 | Two spacers at top
+<img src="images/Internal-Support-Back.png" width="132" alt="Internal Support Back"> | [Internal Support Back](../parts/stl/Internal%20Support%20Back.stl) | 1 | Two spacers at top
+<img src="images/Toy-Mount-Internal.png" width="132" alt="Toy Mount Internal"> | [Toy Mount Internal](../parts/stl/Toy%20Mount%20Internal.stl) | 1 | Motor below, rods above
+<img src="images/Full-length-attachment-rail.png" width="132" alt="Full-length attachment rail"> | [Full-length attachment rail](../parts/stl/Full-length%20attachment%20rail.stl) | 1 | One rail only
+<img src="images/Left-front-riser.png" width="132" alt="Left front riser"> | [Left front riser](../parts/stl/Left%20front%20riser.stl) | 1 | Match side and base segment
+<img src="images/Left-center-riser.png" width="132" alt="Left center riser"> | [Left center riser](../parts/stl/Left%20center%20riser.stl) | 1 | Match side and base segment
+<img src="images/Left-rear-riser.png" width="132" alt="Left rear riser"> | [Left rear riser](../parts/stl/Left%20rear%20riser.stl) | 1 | Match side and base segment
+<img src="images/Right-front-riser.png" width="132" alt="Right front riser"> | [Right front riser](../parts/stl/Right%20front%20riser.stl) | 1 | Match side and base segment
+<img src="images/Right-center-riser.png" width="132" alt="Right center riser"> | [Right center riser](../parts/stl/Right%20center%20riser.stl) | 1 | Match side and base segment
+<img src="images/Right-rear-riser.png" width="132" alt="Right rear riser"> | [Right rear riser](../parts/stl/Right%20rear%20riser.stl) | 1 | Match side and base segment
 
 ## Shell lining
 
@@ -71,4 +71,4 @@ Power | Cable and protection hardware | 1 | Select wiring, DC disconnect and ove
 
 **Internal hardware subtotal** — 8 socket screws, 8 plain hex nuts, 8 nylon insert locknuts, 8 rail locknuts and 24 flat washers. Keep the two washer thicknesses separate. Shell hardware is additional. The seam and foot lengths are calculated with two 1.6 mm washers per screw.
 
-[Insert specification](https://cnckitchen.store/products/heat-set-insert-m6-x-6-8-20-pieces) · [Mounting dimensions](../Tapered%20Saddle/Parametric/M6%20shell%20mounting.md)
+[Insert specification](https://cnckitchen.store/products/heat-set-insert-m6-x-6-8-20-pieces) · [Mounting dimensions](M6-shell-mounting.md)
