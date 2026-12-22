@@ -1,5 +1,11 @@
 # SaddleVibe
 
+I ran across _DirtyDIY_'s [saddle vibrator design](https://cults3d.com/en/3d-model/naughties/diy-saddle-vibe), which uses an off-the-shelf vibrator motor for a 3D-printed saddle vibrator.
+
+This design is inspired by his design (the internal mounting is essentially the same).
+
+The shape of my machine was inspired by the _Tremor_ saddle vibrator, which reportedly is more comfortable on the legs than the _Sybian_. I didn't think that the added stimulation from the insertable attachments would be worth the additional complexity.
+
 This repository contains a printable saddle with a suspended motor plate, a removable attachment rail and a segmented base. Both builds use the same three base plates, M6 shell inserts and extended seam ears.
 
 <p align="center">
