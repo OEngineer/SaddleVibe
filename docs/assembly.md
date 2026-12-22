@@ -198,7 +198,7 @@ The shell is outside the rod clamping stack. Check that the lower rail nuts clea
 
 ### Silicone mat with the Tremor Bridge
 
-The photo shows the raised build. The mat’s 15 in dimension runs over the top and down both sides of the shell. The optional Tremor “Bridge” silicone attachment runs lengthwise along the top, with its flange covering the slot.
+The photo shows the raised build. The mat’s 15 in dimension runs over the top and down both sides of the shell. The optional [Tremor “Bridge” silicone attachment](https://www.amazon.com/dp/B07C9C4NQM) runs lengthwise along the top, with its flange covering the slot.
 
 [![Raised black saddle with the red silicone mat draped over both sides and the Tremor Bridge on top](images/silicone-mat-bridge.jpg)](images/silicone-mat-bridge.jpg)
 
